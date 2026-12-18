@@ -1,0 +1,146 @@
+[
+  {
+    "k": 0,
+    "test_index": 0,
+    "label": "cat",
+    "pred": "cat",
+    "logits": [
+      85750,
+      1010,
+      -47660,
+      -101518
+    ]
+  },
+  {
+    "k": 1,
+    "test_index": 1,
+    "label": "cat",
+    "pred": "cat",
+    "logits": [
+      68313,
+      -34378,
+      -13648,
+      -88567
+    ]
+  },
+  {
+    "k": 2,
+    "test_index": 17,
+    "label": "cat",
+    "pred": "cat",
+    "logits": [
+      57401,
+      -27529,
+      -21035,
+      -50736
+    ]
+  },
+  {
+    "k": 3,
+    "test_index": 2,
+    "label": "dog",
+    "pred": "dog",
+    "logits": [
+      -26195,
+      41968,
+      -34948,
+      -26618
+    ]
+  },
+  {
+    "k": 4,
+    "test_index": 4,
+    "label": "dog",
+    "pred": "dog",
+    "logits": [
+      -6870,
+      51672,
+      -119489,
+      1224
+    ]
+  },
+  {
+    "k": 5,
+    "test_index": 8,
+    "label": "dog",
+    "pred": "deer",
+    "logits": [
+      -31638,
+      -11733,
+      56249,
+      -49857
+    ]
+  },
+  {
+    "k": 6,
+    "test_index": 7,
+    "label": "deer",
+    "pred": "deer",
+    "logits": [
+      -18075,
+      -40169,
+      79550,
+      -74557
+    ]
+  },
+  {
+    "k": 7,
+    "test_index": 9,
+    "label": "deer",
+    "pred": "deer",
+    "logits": [
+      -1811,
+      -19062,
+      39055,
+      -57723
+    ]
+  },
+  {
+    "k": 8,
+    "test_index": 11,
+    "label": "deer",
+    "pred": "deer",
+    "logits": [
+      -12770,
+      -64982,
+      78529,
+      -72512
+    ]
+  },
+  {
+    "k": 9,
+    "test_index": 3,
+    "label": "horse",
+    "pred": "horse",
+    "logits": [
+      -58115,
+      -63097,
+      -62328,
+      160884
+    ]
+  },
+  {
+    "k": 10,
+    "test_index": 5,
+    "label": "horse",
+    "pred": "horse",
+    "logits": [
+      -62206,
+      -10623,
+      -104136,
+      133033
+    ]
+  },
+  {
+    "k": 11,
+    "test_index": 6,
+    "label": "horse",
+    "pred": "horse",
+    "logits": [
+      -7925,
+      12182,
+      -56714,
+      27124
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "classes": [
+    "cat",
+    "dog",
+    "deer",
+    "horse"
+  ],
+  "input_zero_point": 128,
+  "input_scale": 0.0078125,
+  "act_max": 127,
+  "notes": "bobot conv urutan [out][in][ky][kx]; fc [kelas][C*H*W] dengan flatten (C,H,W); .mem = hex two's complement satu nilai per baris; requant: clip((acc*m + (1<<(shift-1))) >> shift, 0, 127)",
+  "layers": [
+    {
+      "name": "conv1",
+      "type": "conv",
+      "w_shape": [
+        16,
+        3,
+        3,
+        3
+      ],
+      "s_in": 0.0078125,
+      "s_w": 0.025325035485695667,
+      "m": 20369,
+      "shift": 22,
+      "pool": false,
+      "s_out": 0.040741514414548874,
+      "M_real": 0.004856271117436521
+    },
+    {
+      "name": "conv2",
+      "type": "conv",
+      "w_shape": [
+        16,
+        16,
+        3,
+        3
+      ],
+      "s_in": 0.040741514414548874,
+      "s_w": 0.002547607177824486,
+      "m": 23162,
+      "shift": 23,
+      "pool": true,
+      "s_out": 0.03759171441197395,
+      "M_real": 0.0027610705226278147
+    },
+    {
+      "name": "conv3",
+      "type": "conv",
+      "w_shape": [
+        32,
+        16,
+        3,
+        3
+      ],
+      "s_in": 0.03759171441197395,
+      "s_w": 0.0030834963471870723,
+      "m": 31688,
+      "shift": 23,
+      "pool": false,
+      "s_out": 0.030685653910040855,
+      "M_real": 0.003777462732703648
+    },
+    {
+      "name": "conv4",
+      "type": "conv",
+      "w_shape": [
+        32,
+        32,
+        3,
+        3
+      ],
+      "s_in": 0.030685653910040855,
+      "s_w": 0.00262917378756005,
+      "m": 24725,
+      "shift": 23,
+      "pool": true,
+      "s_out": 0.027372093871235847,
+      "M_real": 0.002947451418731247
+    },
+    {
+      "name": "conv5",
+      "type": "conv",
+      "w_shape": [
+        64,
+        32,
+        3,
+        3
+      ],
+      "s_in": 0.027372093871235847,
+      "s_w": 0.0017420372625035563,
+      "m": 25931,
+      "shift": 23,
+      "pool": true,
+      "s_out": 0.01542537659406662,
+      "M_real": 0.003091218369007564
+    },
+    {
+      "name": "fc",
+      "type": "fc",
+      "w_shape": [
+        4,
+        1024
+      ],
+      "s_in": 0.01542537659406662,
+      "s_w": 0.0017284347316411537
+    }
+  ]
+}
